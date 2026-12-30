@@ -1,0 +1,102 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #141e30, #243b55);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 525px;
+    padding: 50px 35px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.13);
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+h1 {
+    font-size: 42px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+/* Input */
+input {
+    width: 70%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    outline: none;
+    font-size: 16px;
+    background: white;
+    color: #1e293b;
+}
+
+/* Search Button */
+button {
+    padding: 14px 18px;
+    border: none;
+    border-radius: 9px;
+    background: #38bdf8;
+    color: #082f49;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+/* Weather Card */
+#weatherCard {
+    margin-top: 28px;
+    padding: 22px;
+    background: rgba(255, 255, 255, 0.10);
+    border-radius: 15px;
+}
+
+#weatherCard p {
+    margin: 14px;
+    font-size: 16px;
+}
+
+#weatherIcon {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+#message {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #7dd3fc;
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .container {
+        padding: 30px 18px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    input {
+        width: 65%;
+    }
+}
